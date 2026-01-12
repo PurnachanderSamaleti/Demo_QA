@@ -6,5 +6,6 @@ exports.AccordionPage = class AccordionPage {
     this.section1 = page.locator('//div[@id="section1Heading"]');
     this.section2 = page.locator('//div[@id="section2Heading"]');
     this.section3 = page.locator('//div[@id="section3Heading"]');
+    
   }
 };
