@@ -1,0 +1,142 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      - generic [ref=f4e6]:
+        - generic [ref=f4e8] [cursor=pointer]:
+          - link [ref=f4e10]:
+            - /url: https://clck.mgid.com/ghits/25566926/i/58092114/0/pp/1/1?h=KZZ37WVmDpnRh2xe1_N0iEXvqKbw3IwoA8Bb9_xDKQc57fF7hA4oGvgtTEvYvvuCZxbJq_gdpdA2O1OutSL8JvzZp_SdmgQNbrdN1_rujDAbRu17tzCl-lQ4K8Zk_qG2&rid=e6d94f96-f071-11f0-934f-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=q0dIOdkuJ1k3&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**
+          - generic [ref=f4e13]:
+            - link "This Herbal Remedy Gave Me Relief From Diabetes" [ref=f4e15]:
+              - /url: https://clck.mgid.com/ghits/25566926/i/58092114/0/pp/1/1?h=KZZ37WVmDpnRh2xe1_N0iEXvqKbw3IwoA8Bb9_xDKQc57fF7hA4oGvgtTEvYvvuCZxbJq_gdpdA2O1OutSL8JvzZp_SdmgQNbrdN1_rujDAbRu17tzCl-lQ4K8Zk_qG2&rid=e6d94f96-f071-11f0-934f-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=q0dIOdkuJ1k3&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**
+            - link "Diabetic Support" [ref=f4e17]:
+              - /url: https://clck.mgid.com/ghits/25566926/i/58092114/0/pp/1/1?h=KZZ37WVmDpnRh2xe1_N0iEXvqKbw3IwoA8Bb9_xDKQc57fF7hA4oGvgtTEvYvvuCZxbJq_gdpdA2O1OutSL8JvzZp_SdmgQNbrdN1_rujDAbRu17tzCl-lQ4K8Zk_qG2&rid=e6d94f96-f071-11f0-934f-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=q0dIOdkuJ1k3&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**
+        - generic [ref=f4e19] [cursor=pointer]:
+          - link [ref=f4e21]:
+            - /url: https://clck.mgid.com/ghits/25832591/i/58092114/0/pp/2/1?h=KZZ37WVmDpnRh2xe1_N0iJ9w7yy-C1rEl2W2BzH0hEl0WwGKiyLs8QE6Yb3ZQ_1_Sr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDBgBbBJncFrIg9sy-uL8_mj&rid=e6d94f96-f071-11f0-934f-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=q0dIOdkuJ1k3&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**
+          - generic [ref=f4e24]:
+            - link "This Simple Natural Method Gave Me Relief From Diabetes" [ref=f4e26]:
+              - /url: https://clck.mgid.com/ghits/25832591/i/58092114/0/pp/2/1?h=KZZ37WVmDpnRh2xe1_N0iJ9w7yy-C1rEl2W2BzH0hEl0WwGKiyLs8QE6Yb3ZQ_1_Sr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDBgBbBJncFrIg9sy-uL8_mj&rid=e6d94f96-f071-11f0-934f-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=q0dIOdkuJ1k3&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**
+            - link "Diabetic Support" [ref=f4e28]:
+              - /url: https://clck.mgid.com/ghits/25832591/i/58092114/0/pp/2/1?h=KZZ37WVmDpnRh2xe1_N0iJ9w7yy-C1rEl2W2BzH0hEl0WwGKiyLs8QE6Yb3ZQ_1_Sr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDBgBbBJncFrIg9sy-uL8_mj&rid=e6d94f96-f071-11f0-934f-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=q0dIOdkuJ1k3&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22] [cursor=pointer]:
+            - generic [ref=e23]:
+              - img [ref=e25]
+              - text: Elements
+            - img [ref=e30]
+          - list [ref=e35]:
+            - listitem [ref=e36] [cursor=pointer]:
+              - img [ref=e37]
+              - generic [ref=e39]: Text Box
+            - listitem [ref=e40] [cursor=pointer]:
+              - img [ref=e41]
+              - generic [ref=e43]: Check Box
+            - listitem [ref=e44] [cursor=pointer]:
+              - img [ref=e45]
+              - generic [ref=e47]: Radio Button
+            - listitem [ref=e48] [cursor=pointer]:
+              - img [ref=e49]
+              - generic [ref=e51]: Web Tables
+            - listitem [ref=e52] [cursor=pointer]:
+              - img [ref=e53]
+              - generic [ref=e55]: Buttons
+            - listitem [ref=e56] [cursor=pointer]:
+              - img [ref=e57]
+              - generic [ref=e59]: Links
+            - listitem [ref=e60] [cursor=pointer]:
+              - img [ref=e61]
+              - generic [ref=e63]: Broken Links - Images
+            - listitem [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+              - generic [ref=e67]: Upload and Download
+            - listitem [ref=e68] [cursor=pointer]:
+              - img [ref=e69]
+              - generic [ref=e71]: Dynamic Properties
+        - generic [ref=e74] [cursor=pointer]:
+          - generic [ref=e75]:
+            - img [ref=e77]
+            - text: Forms
+          - img [ref=e83]
+        - generic [ref=e89] [cursor=pointer]:
+          - generic [ref=e90]:
+            - img [ref=e92]
+            - text: Alerts, Frame & Windows
+          - img [ref=e97]
+        - generic [ref=e103] [cursor=pointer]:
+          - generic [ref=e104]:
+            - img [ref=e106]
+            - text: Widgets
+          - img [ref=e111]
+        - generic [ref=e117] [cursor=pointer]:
+          - generic [ref=e118]:
+            - img [ref=e120]
+            - text: Interactions
+          - img [ref=e125]
+        - generic [ref=e131] [cursor=pointer]:
+          - generic [ref=e132]:
+            - img [ref=e134]
+            - text: Book Store Application
+          - img [ref=e139]
+      - generic [ref=e143]:
+        - heading "Text Box" [level=1] [ref=e144]
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e149]: Full Name
+            - textbox "Full Name" [ref=e151]: Purna Chander
+          - generic [ref=e152]:
+            - generic [ref=e154]: Email
+            - textbox "name@example.com" [ref=e156]: purnachander@gmail.com
+          - generic [ref=e157]:
+            - generic [ref=e159]: Current Address
+            - textbox "Current Address" [ref=e161]: Hyderabad
+          - generic [ref=e162]:
+            - generic [ref=e164]: Permanent Address
+            - textbox [ref=e166]: Hyderabad
+          - button "Submit" [active] [ref=e169] [cursor=pointer]
+          - generic [ref=e171]:
+            - paragraph [ref=e172]: Name:Purna Chander
+            - paragraph [ref=e173]: Email:purnachander@gmail.com
+            - paragraph [ref=e174]: Current Address :Hyderabad
+            - paragraph [ref=e175]: Permananet Address :Hyderabad
+        - iframe [ref=e179]:
+          - generic [ref=f16e8] [cursor=pointer]:
+            - link [ref=f16e10]:
+              - /url: https://clck.mgid.com/ghits/25832600/i/58092122/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBrMRzNjcTG7TBFPvnGOyZi3GuyTbTpLpUm9YVHEZRwQ0cnSQSIyI2QWN7fi1KR5iiPzZp_SdmgQNbrdN1_rujDC1pQ3Yn7FofRiQP1Q-FtZP&rid=f37b1dab-f071-11f0-835f-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkTotcHMnYqNGVwm8XjpUrIQCxQVIyhFlf97PBeF6OmlM9xs2CRopwFegJtkz8BAfvA**&muid=q0dIOdkuJ1k3
+            - generic [ref=f16e13]:
+              - link "Diabetic Support" [ref=f16e15]:
+                - /url: https://clck.mgid.com/ghits/25832600/i/58092122/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBrMRzNjcTG7TBFPvnGOyZi3GuyTbTpLpUm9YVHEZRwQ0cnSQSIyI2QWN7fi1KR5iiPzZp_SdmgQNbrdN1_rujDC1pQ3Yn7FofRiQP1Q-FtZP&rid=f37b1dab-f071-11f0-835f-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkTotcHMnYqNGVwm8XjpUrIQCxQVIyhFlf97PBeF6OmlM9xs2CRopwFegJtkz8BAfvA**&muid=q0dIOdkuJ1k3
+              - link "Diabetes Gone Forever! Do This Before You Sleep" [ref=f16e17]:
+                - /url: https://clck.mgid.com/ghits/25832600/i/58092122/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBrMRzNjcTG7TBFPvnGOyZi3GuyTbTpLpUm9YVHEZRwQ0cnSQSIyI2QWN7fi1KR5iiPzZp_SdmgQNbrdN1_rujDC1pQ3Yn7FofRiQP1Q-FtZP&rid=f37b1dab-f071-11f0-835f-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkTotcHMnYqNGVwm8XjpUrIQCxQVIyhFlf97PBeF6OmlM9xs2CRopwFegJtkz8BAfvA**&muid=q0dIOdkuJ1k3
+              - link "Learn more→" [ref=f16e19]:
+                - /url: https://clck.mgid.com/ghits/25832600/i/58092122/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBrMRzNjcTG7TBFPvnGOyZi3GuyTbTpLpUm9YVHEZRwQ0cnSQSIyI2QWN7fi1KR5iiPzZp_SdmgQNbrdN1_rujDC1pQ3Yn7FofRiQP1Q-FtZP&rid=f37b1dab-f071-11f0-835f-c4cbe1e8d8dc&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkTotcHMnYqNGVwm8XjpUrIQCxQVIyhFlf97PBeF6OmlM9xs2CRopwFegJtkz8BAfvA**&muid=q0dIOdkuJ1k3
+      - generic [ref=e184]:
+        - img "Build PlayWright tests with AI" [ref=e186] [cursor=pointer]
+        - iframe [ref=e189]:
+          - generic [ref=f15e7] [cursor=pointer]:
+            - link [ref=f15e8]:
+              - /url: https://clck.mgid.com/ghits/25832600/i/58092113/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBpd6xVRfOpfilWoIZ0PbTQDMwo7q9zn9QUy9_4WwtgGKSr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDCw_W0OxXVDpgYu5qaadWaO&rid=f37b4709-f071-11f0-9354-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**&muid=q0dIOdkuJ1k3
+            - generic [ref=f15e9]:
+              - link [ref=f15e11]:
+                - /url: https://clck.mgid.com/ghits/25832600/i/58092113/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBpd6xVRfOpfilWoIZ0PbTQDMwo7q9zn9QUy9_4WwtgGKSr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDCw_W0OxXVDpgYu5qaadWaO&rid=f37b4709-f071-11f0-9354-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**&muid=q0dIOdkuJ1k3
+              - generic [ref=f15e14]:
+                - link "Diabetes Gone Forever! Do This Before You Sleep" [ref=f15e16]:
+                  - /url: https://clck.mgid.com/ghits/25832600/i/58092113/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBpd6xVRfOpfilWoIZ0PbTQDMwo7q9zn9QUy9_4WwtgGKSr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDCw_W0OxXVDpgYu5qaadWaO&rid=f37b4709-f071-11f0-9354-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**&muid=q0dIOdkuJ1k3
+                - link "Diabetic Support" [ref=f15e18]:
+                  - /url: https://clck.mgid.com/ghits/25832600/i/58092113/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBpd6xVRfOpfilWoIZ0PbTQDMwo7q9zn9QUy9_4WwtgGKSr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDCw_W0OxXVDpgYu5qaadWaO&rid=f37b4709-f071-11f0-9354-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**&muid=q0dIOdkuJ1k3
+                - link [ref=f15e19]:
+                  - /url: https://clck.mgid.com/ghits/25832600/i/58092113/0/pp/1/5?h=QHQJ6eiLkKAJcSyqEj2HBpd6xVRfOpfilWoIZ0PbTQDMwo7q9zn9QUy9_4WwtgGKSr0awgNsrxOk-pKIdY7uavzZp_SdmgQNbrdN1_rujDCw_W0OxXVDpgYu5qaadWaO&rid=f37b4709-f071-11f0-9354-d404e676c2e0&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&st=330&mp4=1&h2=XSexv4R9dNKoGxFYdxhrkYNLSG4UbKMGxZxPQBEUpqa1rzEWQZezd-64DXb6fFOmiWyh0fIMGVL7lN_AYA0XXA**&muid=q0dIOdkuJ1k3
+                  - img [ref=f15e20]
+    - contentinfo [ref=e190]:
+      - generic [ref=e191]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```
